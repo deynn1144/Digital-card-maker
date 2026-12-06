@@ -1,5 +1,4 @@
 # Digital-card-maker
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -20,9 +19,6 @@ h1{font-size:clamp(26px,7vw,34px);line-height:1.12;margin:10px 0 8px;letter-spac
 a.button{display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:var(--white);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-weight:600;transition:background .2s,border-color .2s}
 a.button:hover{background:#222228;border-color:#777}
 small{display:block;text-align:left;color:var(--muted);font-weight:400;font-size:12px;margin-top:3px}
-.panel{background:#fff;color:#111;border-radius:18px;padding:18px;margin-top:24px}
-.panel h2{font-size:16px;margin:0 0 12px}
-.save{display:inline-block;background:#111;color:#fff;text-decoration:none;border-radius:999px;padding:11px 18px;font-size:13px;font-weight:650}
 footer{font-size:11px;color:#777;margin-top:22px}
 </style>
 </head>
@@ -38,10 +34,6 @@ footer{font-size:11px;color:#777;margin-top:22px}
     <a class="button" href="https://www.instagram.com/laurncxz_/" target="_blank" rel="noopener noreferrer"><span>Instagram<small>@laurncxz_</small></span><span>↗</span></a>
     <a class="button" href="https://www.tiktok.com/@deynnlaurence" target="_blank" rel="noopener noreferrer"><span>TikTok<small>@deynnlaurence</small></span><span>↗</span></a>
   </nav>
-  <section class="panel">
-    <h2>Save my contact</h2>
-<a class="save" href="dane-laurence-hernandez.vcf" download>Download Contact</a>
-  </section>
   <footer>Personal digital card · Dane Laurence Hernandez</footer>
 </main>
 </body>
